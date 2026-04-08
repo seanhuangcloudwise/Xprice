@@ -1,0 +1,81 @@
+# 竞品采集模板 - 直接竞争对手
+
+_metadata:
+  collected_at: "2026-04-07T12:00:00Z"
+  collected_by: "Manus AI"
+  source_type: "public"
+  confidence: 0.60
+  source_url: "https://www.seemse.com/products/inspection-robot"
+  source_channel: "official website"
+  methodology: "官网产品介绍及行业报告"
+  valid_from: "2026-04-01"
+  valid_to: "2026-12-31"
+  analyst_notes: |
+    蜜蜂巡检机器人是武汉金章科技（SEEMSE）针对IDC机房推出的专用产品。
+    【置信度说明】
+    - 产品能力可信度：Medium-High (0.85)，基于官网产品页介绍。
+    - 价格可信度：Low (0.35)，官方未公开报价，当前价格区间纯粹参考行业中端机型进行推演，未经销售询价验证。综合置信度下调至0.60。
+
+competitor_name: "武汉金章科技（SEEMSE）"
+product_name: "蜜蜂巡检机器人"
+category: "direct"
+
+pricing:
+  suggested_price: 250000                # 单位：CNY，参考中端机型价格区间
+  price_range: [150000, 350000]
+  pricing_model: "一次性采购"
+  typical_discount: 0.10                 # 预估行业平均折扣
+  discount_conditions: "项目打包或批量采购"
+  warranty_period_months: 12
+
+features:
+  - "SLAM激光导航与视觉融合定位"
+  - "智能仪表与状态灯精确识别（红黄绿蓝）"
+  - "热敏检测与温度异常告警"
+  - "气体检测（可选配二氧化硫、TVOC等探头）"
+  - "智能构建三维地图"
+  - "云台自动升降（0.6-2.0米范围）"
+  - "自动返航充电与7*24小时不间断巡检"
+
+capabilities_vs_ours:
+  indoor_navigation: "equivalent"        # 均支持SLAM导航与避障
+  outdoor_navigation: "worse"            # 蜜蜂主要针对室内IDC场景
+  multi_modal_sensing: "equivalent"      # 均具备温湿度、气体、视觉、红外等感知
+  ai_processing: "equivalent"            # 均具备状态灯识别、仪表识别等AI能力
+  ease_of_deployment: "equivalent"       # 均强调无轨自然导航，无需场景改造
+
+market_presence:
+  founded_year: 2018
+  employees_count: 100
+  key_customers:
+    - "西蓝集团"
+    - "城市生命线项目"
+  estimated_annual_revenue: 50000000     # 预估
+  market_share_estimate: 0.05            # 预估
+
+competitive_notes: |
+  优势：
+  - 专注于IDC机房和配电房等室内场景，功能针对性强。
+  - 云台升降范围大（0.6-2.0米），能覆盖不同高度的机柜设备。
+  - 具备精确的状态灯颜色识别和多孔机柜门粗识别能力。
+  
+  劣势：
+  - 品牌知名度相较于头部机器人企业略低。
+  - 整体解决方案的端云一体化闭环能力不如云智慧X1强调得突出。
+
+sourcing_details:
+  - url: "https://www.seemse.com/products/inspection-robot"
+    type: "official"
+    title: "蜜蜂巡检机器人 - 产品中心 - SEEMSE"
+    accessed_at: "2026-04-07"
+
+# 指标对标（相对于云智慧数据中心机器人X1）
+competitive_positioning:
+  price_vs_ours: 1.0                      # 假设价格持平
+  feature_completeness_score: 0.85        # 功能完整度评分
+  market_adoption: "moderate"             # weak | moderate | strong
+  threat_level: "medium"                  # low | medium | high
+  recommended_positioning: "equivalent"
+
+last_updated: "2026-04-07T12:00:00Z"
+verification_status: "active"             # active | archived | needs_update

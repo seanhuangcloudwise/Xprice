@@ -1,0 +1,110 @@
+# 竞品采集模板 - 直接竞争对手
+
+_metadata:
+  collected_at: "2026-04-07T14:00:00+08:00"
+  collected_by: "Collector Agent"
+  source_type: "public"
+  confidence: 0.55
+  source_url: "https://www.kilox.cn/product/D02S"
+  source_channel: "official website + news articles"
+  methodology: "官网产品页 + 新闻稿 + 案例文章"
+  valid_from: "2026-04-07"
+  valid_to: "2026-07-07"
+  analyst_notes: |
+    千巡官网产品详情页为SPA动态渲染，核心参数表格无法通过静态抓取获取，
+    规格数据来自官网新闻稿（newsinfo36、newsinfo37）及行业报道。
+    【置信度说明】
+    - 产品能力可信度：Medium (0.75)，官网产品详情页为动态渲染，核心参数表格无法完整抓取，部分规格依赖新闻稿及行业报道拼凑。
+    - 价格可信度：Low (0.35)，定价纯属行业估算，未经销售询价验证。综合置信度下调至0.55。
+
+competitor_name: "千巡科技（深圳）有限公司"
+product_name: "室内巡检机器人 D02S"
+category: "direct"
+
+pricing:
+  suggested_price: 280000                # 单位：CNY，行业估算中位值
+  price_range: [200000, 350000]
+  pricing_model: "一次性采购"
+  typical_discount: 0.10                 # 批量采购约10%折扣
+  discount_conditions: "≥3套或与安巡系统软件打包采购"
+  warranty_period_months: 12
+
+features:
+  - "室内SLAM导航（激光雷达+视觉多传感器融合，厘米级语义地图）"
+  - "可升降云台（覆盖全高度机柜）"
+  - "高清可见光相机（仪表读数、设备外观采集）"
+  - "红外热成像（设备温度异常检测）"
+  - "机身宽度0.45m，可通过≤0.8m狭窄通道"
+  - "故障30秒精准定位，告警响应延迟<0.5s"
+  - "设备空间坐标与运行参数绑定引擎（首创）"
+  - "安巡系统：空间总览/自动任务/远程监控/结果总览/数字孪生五大模块"
+  - "数字孪生平台（1:1还原机房实体，实时映射）"
+  - "支持本地与公有云部署，微服务架构"
+  - "交付即部署：踏勘扫图-出厂预制-现场即用，部署周期从6天压缩至1天"
+  - "适用场景：数据中心机房、变电站室内保护小室、屏柜群、配电室"
+
+capabilities_vs_ours:
+  indoor_navigation: "equivalent"        # 同样激光SLAM+视觉融合，厘米级精度
+  outdoor_navigation: "worse"            # 无室外产品，D21S为独立室外机型
+  multi_modal_sensing: "equivalent"      # 激光+可见光+红外热成像，与X1基本持平
+  ai_processing: "equivalent"            # 深度学习+安巡AI平台，能力相近
+  ease_of_deployment: "better"           # "交付即部署"是其差异化卖点，部署效率高
+  asset_inventory: "worse"               # 无明确资产盘点（RFID/条码）能力描述
+  mechanical_arm: "worse"                # 无机械臂，不能开关机柜门
+  terrain_adaptability: "worse"          # 仅支持平坦室内，无楼梯/陡坡通过能力
+
+market_presence:
+  founded_year: 2019                     # 估算，深圳公司，近年快速成长
+  employees_count: 200                   # 估算
+  key_customers:
+    - "国家电网"
+    - "国家能源集团"
+    - "日本东京电力"
+    - "空军（军工飞机巡检）"
+    - "中航工业"
+  estimated_annual_revenue: 100000000    # 估算约1亿元
+  market_share_estimate: 0.08            # 估算8%，电力巡检市场份额较高，IDC份额较小
+
+competitive_notes: |
+  优势：
+  - "交付即部署"模式显著降低客户部署成本与周期，是明确的差异化卖点
+  - 深耕电力行业，在变电站室内屏柜巡检场景技术积累深厚
+  - 安巡系统+数字孪生平台构成完整软硬件生态，系统集成能力强
+  - 已获多项行业权威奖项，品牌背书较强
+  - 与华为、哈工大合作研发行业AI大模型，技术路线前瞻
+
+  劣势：
+  - IDC数据中心非主战场，主要客户集中在能源电力领域
+  - 无机械臂操作能力，无法完成开关机柜门等复合作业
+  - 官网产品详情页动态渲染，参数透明度不足，客户决策成本高
+  - 无资产盘点（RFID）能力，IDC场景功能覆盖不完整
+  - 不支持楼梯、陡坡等复杂地形，通过性弱于X1
+
+sourcing_details:
+  - url: "https://www.kilox.cn/newsinfo36.html"
+    type: "official"
+    title: "荣誉时刻 | 产品与方案成果斩获三项殊荣！以创新之力领跑电力智能巡检运维"
+    accessed_at: "2026-04-07"
+  - url: "https://www.kilox.cn/newsinfo37.html"
+    type: "official"
+    title: "交付即部署 | 千巡科技D02 Lite重新定义巡检机器人交付标准"
+    accessed_at: "2026-04-07"
+  - url: "https://www.kilox.cn/industry/datacenter"
+    type: "official"
+    title: "千巡科技数据中心行业解决方案页"
+    accessed_at: "2026-04-07"
+  - url: "https://marketplace.huaweicloud.com/series/4a8a1ab736f64d169d9e9d7690882d44-1-I"
+    type: "third_party"
+    title: "华为云市场 - 千巡科技IDC巡检机器人解决方案"
+    accessed_at: "2026-04-07"
+
+# 指标对标（相对于我们X1产品）
+competitive_positioning:
+  price_vs_ours: 0.95                    # 估算略低于X1定价
+  feature_completeness_score: 0.65       # IDC场景功能完整度偏低（缺机械臂、RFID盘点）
+  market_adoption: "moderate"            # IDC市场渗透有限，电力市场较强
+  threat_level: "medium"                 # 在IDC场景威胁中等，电力场景不直接竞争
+  recommended_positioning: "IDC专业化 + 复合作业能力 + 地形通过性"
+
+last_updated: "2026-04-07T14:00:00+08:00"
+verification_status: "active"

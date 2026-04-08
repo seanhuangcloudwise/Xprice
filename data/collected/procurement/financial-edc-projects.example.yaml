@@ -1,0 +1,187 @@
+segment: financial-edc
+
+_metadata:
+  collected_at: "2026-04-07T10:30:00Z"
+  collected_by: "external-tool"
+  source_type: "public"
+  confidence: 0.90
+  source_channels:
+    - "https://www.ccgp.gov.cn/"
+    - "https://www.ggzy.beijing.gov.cn/"
+  collection_method: "external crawler export -> manual check"
+  data_period: "2024-01-01~2026-04-07"
+  valid_from: "2026-04-07"
+  valid_to: "2026-10-07"
+
+total_projects: 3
+
+projects:
+  - project_id: "CCGP202603001"
+    project_name: "某银行数据中心巡检机器人采购项目"
+    tender_category: "信息技术服务"
+
+    budget:
+      budgeted_amount: 680000
+      highest_limit_price: 650000
+      currency: "CNY"
+
+    transaction:
+      status: "成交"
+      transaction_price: 612000
+      winning_bidder: "某智能装备有限公司"
+      transaction_date: "2026-03-18"
+
+    description:
+      equipment_type: "巡检机器人"
+      quantity: 2
+      unit: "台"
+      technical_requirements: "机房自主导航、红外测温、7x24远程告警"
+      target_facility: "金融数据中心"
+
+    procurement:
+      tender_date: "2026-02-25"
+      deadline: "2026-03-10"
+      evaluation_method: "综合评分法"
+      procurement_method: "公开招标"
+      bidders_count: 4
+
+    organization:
+      buyer_name: "某银行总行"
+      buyer_type: "国企-金融"
+      buyer_industry: "金融服务"
+      region: "北京"
+      region_code: "11"
+
+    source:
+      source_url: "https://www.ccgp.gov.cn/cggg/.../CCGP202603001.html"
+      source_platform: "ccgp.gov.cn"
+      accessed_at: "2026-04-07T10:10:00Z"
+
+    data_quality:
+      completeness_score: 0.96
+      confidence: 0.92
+      notes: "官方中标公告，字段完整"
+
+  - project_id: "BJGGZY202512118"
+    project_name: "某金融机构机房自动化巡检设备采购"
+    tender_category: "硬件设备"
+
+    budget:
+      budgeted_amount: 450000
+      highest_limit_price: 430000
+      currency: "CNY"
+
+    transaction:
+      status: "成交"
+      transaction_price: 398000
+      winning_bidder: "某机器人科技有限公司"
+      transaction_date: "2025-12-28"
+
+    description:
+      equipment_type: "自动化巡检设备"
+      quantity: 1
+      unit: "套"
+      technical_requirements: "支持BMS对接、夜间巡检、异常图片回传"
+      target_facility: "核心机房"
+
+    procurement:
+      tender_date: "2025-11-30"
+      deadline: "2025-12-15"
+      evaluation_method: "经评审的最低价法"
+      procurement_method: "竞争性谈判"
+      bidders_count: 3
+
+    organization:
+      buyer_name: "某证券公司"
+      buyer_type: "民企-金融"
+      buyer_industry: "证券"
+      region: "北京"
+      region_code: "11"
+
+    source:
+      source_url: "https://www.ggzy.beijing.gov.cn/.../BJGGZY202512118"
+      source_platform: "ggzy.beijing.gov.cn"
+      accessed_at: "2026-04-07T10:15:00Z"
+
+    data_quality:
+      completeness_score: 0.93
+      confidence: 0.88
+      notes: "地方交易中心公告，价格字段明确"
+
+  - project_id: "CCGP202410532"
+    project_name: "某保险公司数据中心运维巡检服务采购"
+    tender_category: "信息技术服务"
+
+    budget:
+      budgeted_amount: 920000
+      highest_limit_price: 900000
+      currency: "CNY"
+
+    transaction:
+      status: "流标"
+
+    description:
+      equipment_type: "运维巡检服务"
+      quantity: 1
+      unit: "年"
+      technical_requirements: "驻场+远程联合巡检，按月提交报告"
+      target_facility: "异地双活数据中心"
+
+    procurement:
+      tender_date: "2024-10-10"
+      deadline: "2024-10-25"
+      evaluation_method: "综合评分法"
+      procurement_method: "公开招标"
+      bidders_count: 2
+
+    organization:
+      buyer_name: "某保险集团"
+      buyer_type: "国企-金融"
+      buyer_industry: "保险"
+      region: "上海"
+      region_code: "31"
+
+    source:
+      source_url: "https://www.ccgp.gov.cn/cggg/.../CCGP202410532.html"
+      source_platform: "ccgp.gov.cn"
+      accessed_at: "2026-04-07T10:20:00Z"
+
+    data_quality:
+      completeness_score: 0.89
+      confidence: 0.86
+      notes: "流标项目，无成交价"
+
+summary_statistics:
+  total_budgeted: 2050000
+  total_transaction: 1010000
+  average_budget: 683333.33
+  average_transaction: 505000
+  price_range: [398000, 612000]
+  successful_rate: 0.67
+  failed_rate: 0.33
+
+  by_region:
+    - region: "北京"
+      region_code: "11"
+      project_count: 2
+      avg_transaction: 505000
+    - region: "上海"
+      region_code: "31"
+      project_count: 1
+      avg_transaction: 0
+
+insights:
+  - "样本中成交价约为预算上限的90%-95%"
+  - "巡检机器人项目成交价集中在39.8万-61.2万"
+  - "综合评分法项目占比高于最低价法"
+
+verification:
+  cross_check_sources:
+    - "ccgp.gov.cn"
+    - "ggzy.beijing.gov.cn"
+  inconsistencies_found: "无"
+  data_alignment: "与同类项目价格区间一致"
+
+last_updated: "2026-04-07T10:30:00Z"
+update_frequency: "monthly"
+next_refresh: "2026-05-07"

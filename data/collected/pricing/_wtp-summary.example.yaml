@@ -1,0 +1,23 @@
+_metadata:
+  generated_at: "2026-04-07T10:30:00Z"
+  generated_by: "external-tool"
+  confidence: 0.80
+
+segments:
+  - segment_id: commercial-idc
+    avg_willingness_to_pay: 520000
+    price_range:
+      low: 420000
+      high: 650000
+    sample_size: 12
+
+  - segment_id: financial-edc
+    avg_willingness_to_pay: 680000
+    price_range:
+      low: 520000
+      high: 900000
+    sample_size: 10
+
+notes:
+  - "把这里替换为你的采集结果"
+  - "填好后复制为 wtp-summary.yaml"

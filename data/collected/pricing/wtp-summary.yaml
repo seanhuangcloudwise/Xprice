@@ -1,0 +1,83 @@
+_metadata:
+  generated_at: '2026-04-07T13:35:10Z'
+  generated_by: wtp-generator
+  confidence: 0.8
+segments:
+- segment_id: target-customer
+  avg_willingness_to_pay: 434358
+  price_range:
+    low: 250000
+    high: 740000
+  sample_size: 13
+notes:
+- auto-generated from collected research sources
+- single target customer WTP is averaged across available researched references
+- details moved to notes_by_segment for report-friendly rendering
+notes_by_segment:
+  target-customer:
+    inputs:
+      target_customer:
+        segment_name: 数据中心目标客户
+        price_sensitivity: low
+        market_size: ___
+      collected_inputs:
+        competitor_prices:
+        - 350000.0
+        - 250000.0
+        - 400000.0
+        - 300000.0
+        - 280000.0
+        procurement_prices:
+        - 380000.0
+        - 433000.0
+        - 597600.0
+        - 535000.0
+        - 480000.0
+        - 740000.0
+        - 347760.0
+        - 367300.0
+        competitor_avg: 316000.0
+        procurement_avg: 485082.5
+    formula:
+      researched_average: average(all available researched source means)
+      source_mean: sum(source_prices) / count(source_prices)
+    signals:
+      competitor_avg: 316000.0
+      procurement_avg: 485082.5
+    weights:
+      competitor_avg: 0.3
+      procurement_avg: 0.7
+    weighted_terms:
+    - signal: competitor_avg
+      value: 316000.0
+      weight: 0.3
+      weighted_value: 94800.0
+    - signal: procurement_avg
+      value: 485082.5
+      weight: 0.7
+      weighted_value: 339557.75
+    intermediate_results:
+      researched_source_count: 2
+      blended_before_rounding: 434357.75
+      blended_after_rounding: 434358
+    bounds:
+      applied: true
+      low: 250000
+      high: 740000
+    data_used:
+      manual:
+      - target_customer_id
+      - target_customer_name
+      - price_sensitivity
+      collected:
+      - competitor/direct/*::pricing.suggested_price
+      - procurement/*-projects.yaml::transaction.robot_transaction_price
+source_manifest:
+  manual: data/raw/manual-input.user-form.yaml
+  collected_competitor:
+  - data/collected/competitor/direct/competitor-kilox.yaml
+  - data/collected/competitor/direct/competitor-moonpac.yaml
+  - data/collected/competitor/direct/competitor-seemse.yaml
+  - data/collected/competitor/direct/competitor-vertiv.yaml
+  - data/collected/competitor/direct/competitor-youibot.yaml
+  collected_procurement: data/collected/procurement/*-projects.yaml

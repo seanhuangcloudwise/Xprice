@@ -1,0 +1,87 @@
+# 竞品采集模板 - 直接竞争对手
+
+_metadata:
+  collected_at: "2026-04-07T12:00:00Z"
+  collected_by: "Manus AI"
+  source_type: "public"
+  confidence: 0.65
+  source_url: "https://www.vertiv.cn/zh-CN/services-catalog/services/performance-optimization-services/smartargus-sarc3a-inspection-robot/"
+  source_channel: "official website"
+  methodology: "官网产品介绍及行业报告"
+  valid_from: "2026-04-01"
+  valid_to: "2026-12-31"
+  analyst_notes: |
+    维谛技术（Vertiv）是全球领先的数字基础设施解决方案提供商，SmartArgus SARC3A是其专业的数据中心巡检机器人，通常结合其运维服务一起提供。
+    【置信度说明】
+    - 产品能力可信度：High (0.95)，基于官网详细规格书及产品手册。
+    - 价格可信度：Low (0.35)，官方未公开报价，当前价格为基于其高端定位及行业打包服务模式的推演估算，未经销售询价验证。综合置信度下调至0.65。
+
+competitor_name: "维谛技术（Vertiv）"
+product_name: "SmartArgus SARC3A"
+category: "direct"
+
+pricing:
+  suggested_price: 400000                # 单位：CNY，参考高端机型及服务打包价格区间
+  price_range: [300000, 500000]
+  pricing_model: "设备采购或服务订阅"
+  typical_discount: 0.10                 # 预估行业平均折扣
+  discount_conditions: "与数据中心基础设施整体解决方案打包"
+  warranty_period_months: 12
+
+features:
+  - "多个高精度工业相机阵列（一次成像完成单机柜巡检）"
+  - "大范围升降臂与灵活云台（全覆盖机房设备）"
+  - "强大的AI视觉识别与灵敏的热源捕捉能力"
+  - "SLAM导航技术与底盘控制技术"
+  - "神经网络识别技术"
+  - "无线数据采集与实时上传"
+  - "16小时超长续航能力"
+
+capabilities_vs_ours:
+  indoor_navigation: "equivalent"        # 均支持SLAM导航与避障
+  outdoor_navigation: "worse"            # SmartArgus主要针对室内IDC场景
+  multi_modal_sensing: "better"          # 相机阵列一次成像完成单机柜巡检，效率极高
+  ai_processing: "equivalent"            # 均具备强大的AI视觉识别能力
+  ease_of_deployment: "equivalent"       # 均强调自动化、数字化巡检
+
+market_presence:
+  founded_year: 2016                     # 维谛技术独立运营年份
+  employees_count: 20000                 # 全球员工数
+  key_customers:
+    - "大型互联网企业"
+    - "电信运营商"
+    - "金融机构"
+  estimated_annual_revenue: 50000000000  # 全球营收（人民币）
+  market_share_estimate: 0.20            # 在高端数据中心运维服务市场占有率高
+
+competitive_notes: |
+  优势：
+  - 作为全球数据中心基础设施巨头，拥有极强的品牌影响力和客户基础。
+  - SmartArgus SARC3A采用相机阵列技术，一次成像完成单机柜巡检，巡检效率极高。
+  - 续航能力强（16小时），适合大型数据中心长时间作业。
+  - 能够与其SiteWeb FMCS厂务监控管理系统等软件平台深度融合，提供完整的数字化运维服务方案。
+  
+  劣势：
+  - 价格高昂，通常作为整体高端解决方案的一部分，对预算有限的客户吸引力不足。
+  - 产品可能更侧重于配合维谛自家的基础设施设备，开放性和兼容性需进一步验证。
+
+sourcing_details:
+  - url: "https://www.vertiv.cn/zh-CN/services-catalog/services/performance-optimization-services/smartargus-sarc3a-inspection-robot/"
+    type: "official"
+    title: "SmartArgus SARC3A机房智能巡检机器人"
+    accessed_at: "2026-04-07"
+  - url: "https://www.vertiv.cn/49064f/globalassets/services/services/performance-optimization-services/smartargus-sarc3a-inspection-robot/smartargus-sarc3a.pdf"
+    type: "official"
+    title: "机房智能巡检机器人 - Vertiv"
+    accessed_at: "2026-04-07"
+
+# 指标对标（相对于云智慧数据中心机器人X1）
+competitive_positioning:
+  price_vs_ours: 1.5                      # 假设价格显著高于X1
+  feature_completeness_score: 0.95        # 功能完整度评分
+  market_adoption: "strong"               # weak | moderate | strong
+  threat_level: "high"                    # low | medium | high
+  recommended_positioning: "premium + ecosystem"
+
+last_updated: "2026-04-07T12:00:00Z"
+verification_status: "active"             # active | archived | needs_update

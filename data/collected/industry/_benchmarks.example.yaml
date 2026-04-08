@@ -1,0 +1,27 @@
+_metadata:
+  collected_at: "2026-04-07T10:30:00Z"
+  collected_by: "external-tool"
+  source_type: "public"
+  confidence: 0.80
+  source_url: "https://example.com/industry-source"
+
+gross_margin:
+  value: 0.35
+  unit: "ratio"
+
+net_margin:
+  value: 0.12
+  unit: "ratio"
+
+market_growth:
+  cagr_value: 0.20
+  period: "3y"
+
+cost_structure:
+  material_ratio: 0.30
+  labor_ratio: 0.22
+  overhead_ratio: 0.18
+
+notes:
+  - "把这里替换为你的采集结果"
+  - "填好后复制为 benchmarks.yaml"

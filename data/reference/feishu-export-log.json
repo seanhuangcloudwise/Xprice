@@ -1,0 +1,10 @@
+{
+  "exported_at": "2026-04-07T12:09:31Z",
+  "report_path": "data/reference/pricing-report.md",
+  "document_token": "",
+  "document_url": "",
+  "status": "failed",
+  "errors": [
+    "HTTP 403 https://open.feishu.cn/open-apis/docx/v1/documents: {\"code\":1770040,\"msg\":\"no folder permission\",\"error\":{\"helps\":[{\"description\":\"无权限在此文件夹下创建文档\"}],\"log_id\":\"202604072009314FA3EA647C026DD73F40\",\"troubleshooter\":\"排查建议查看(Troubleshooting suggestions): https://open.feishu.cn/search?from=openapi&log_id=202604072009314FA3EA647C026DD73F40&code=1770040&method_id=7055124481601732610\"}}"
+  ]
+}

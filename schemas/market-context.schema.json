@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MarketContext",
+  "description": "Output of the Collector agent — normalized market data with evidence tagging.",
+  "type": "object",
+  "required": ["schema_version", "artifact_type", "run_id", "created_at", "created_by", "product", "currency", "segments", "internal_costs", "data_quality"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "artifact_type": { "const": "market-context" },
+    "run_id": { "type": "string", "format": "uuid" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "created_by": { "const": "collector" },
+    "product": {
+      "type": "object",
+      "required": ["name", "category"],
+      "properties": {
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "description": { "type": "string" }
+      }
+    },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "segments": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["segment_id", "segment_name"],
+        "properties": {
+          "segment_id": { "type": "string" },
+          "segment_name": { "type": "string" },
+          "market_size": { "type": "number", "minimum": 0 },
+          "market_profile": {
+            "type": "object",
+            "properties": {
+              "market_size": { "type": "number", "minimum": 0 },
+              "serviceable_addressable_value": { "type": "number", "minimum": 0 },
+              "serviceable_obtainable_value": { "type": "number", "minimum": 0 },
+              "growth": {
+                "type": "object",
+                "properties": {
+                  "cagr_3y": { "type": ["number", "null"] },
+                  "cagr_5y": { "type": ["number", "null"] }
+                }
+              },
+              "source": { "$ref": "#/$defs/evidence" },
+              "notes": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "avg_willingness_to_pay": { "type": "number", "minimum": 0 },
+          "price_sensitivity": { "type": "string", "enum": ["low", "medium", "high"] },
+          "source": { "$ref": "#/$defs/evidence" }
+        }
+      }
+    },
+    "competitor_prices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["competitor", "product_name", "price"],
+        "properties": {
+          "competitor": { "type": "string" },
+          "product_name": { "type": "string" },
+          "price": { "type": "number", "minimum": 0 },
+          "pricing_model": { "type": "string" },
+          "features_included": { "type": "array", "items": { "type": "string" } },
+          "discount_patterns": { "type": "string" },
+          "source": { "$ref": "#/$defs/evidence" }
+        }
+      }
+    },
+    "internal_costs": {
+      "type": "object",
+      "required": ["total_unit_cost"],
+      "properties": {
+        "total_unit_cost": { "type": "number", "minimum": 0 },
+        "material_cost": { "type": "number", "minimum": 0 },
+        "labor_cost": { "type": "number", "minimum": 0 },
+        "overhead_cost": { "type": "number", "minimum": 0 },
+        "delivery_cost": { "type": "number", "minimum": 0 },
+        "support_cost": { "type": "number", "minimum": 0 },
+        "source": { "$ref": "#/$defs/evidence" }
+      }
+    },
+    "demand_signals": {
+      "type": "object",
+      "properties": {
+        "seasonality_pattern": { "type": "string" },
+        "trend_direction": { "type": "string", "enum": ["growing", "stable", "declining"] },
+        "elasticity_estimate": { "type": "number" },
+        "source": { "$ref": "#/$defs/evidence" }
+      }
+    },
+    "industry_benchmarks": {
+      "type": "object",
+      "properties": {
+        "benchmark_scope": { "type": "string" },
+        "avg_gross_margin": { "type": "number", "minimum": 0, "maximum": 1 },
+        "avg_net_margin": { "type": "number", "minimum": 0, "maximum": 1 },
+        "market_growth_rate": { "type": "number" },
+        "cost_structure": {
+          "type": "object",
+          "properties": {
+            "material_ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+            "labor_ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+            "overhead_ratio": { "type": "number", "minimum": 0, "maximum": 1 }
+          }
+        },
+        "source": { "$ref": "#/$defs/evidence" }
+      }
+    },
+    "data_quality": {
+      "type": "object",
+      "required": ["overall_confidence"],
+      "properties": {
+        "overall_confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "stale_fields": { "type": "array", "items": { "type": "string" } },
+        "gaps_requiring_manual_input": { "type": "array", "items": { "type": "string" } },
+        "conflicting_sources": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": ["source_type", "collected_at"],
+      "properties": {
+        "source_type": { "type": "string", "enum": ["public", "manual"] },
+        "source_url": { "type": "string" },
+        "source_channel": { "type": "string" },
+        "collected_at": { "type": "string", "format": "date-time" },
+        "valid_from": { "type": "string", "format": "date" },
+        "valid_to": { "type": "string", "format": "date" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

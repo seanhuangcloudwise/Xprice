@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FinalRecommendation",
+  "description": "Output of the Synthesizer agent — final pricing recommendation with audit trail.",
+  "type": "object",
+  "required": ["schema_version", "artifact_type", "run_id", "created_at", "created_by", "product", "currency", "segment_recommendations", "decision_summary", "approval"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "artifact_type": { "const": "final-recommendation" },
+    "run_id": { "type": "string", "format": "uuid" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "created_by": { "const": "synthesizer" },
+    "product": { "type": "string" },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "segment_recommendations": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["recommended_price", "acceptable_range", "primary_methodology", "confidence"],
+        "properties": {
+          "recommended_price": { "type": "number", "minimum": 0 },
+          "acceptable_range": {
+            "type": "object",
+            "required": ["floor", "ceiling"],
+            "properties": {
+              "floor": { "type": "number", "minimum": 0 },
+              "ceiling": { "type": "number", "minimum": 0 }
+            }
+          },
+          "primary_methodology": { "type": "string" },
+          "original_proposal_price": { "type": "number", "minimum": 0 },
+          "was_modified": { "type": "boolean" },
+          "modification_reason": { "type": "string" },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "risk_level": { "type": "string", "enum": ["low", "medium", "high"] }
+        }
+      }
+    },
+    "decision_summary": {
+      "type": "object",
+      "required": ["rationale", "challenges_addressed", "challenges_deferred"],
+      "properties": {
+        "rationale": { "type": "string" },
+        "challenges_addressed": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["topic", "resolution"],
+            "properties": {
+              "topic": { "type": "string" },
+              "resolution": { "type": "string" },
+              "price_impact": { "type": "string" }
+            }
+          }
+        },
+        "challenges_deferred": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["topic", "reason"],
+            "properties": {
+              "topic": { "type": "string" },
+              "reason": { "type": "string" }
+            }
+          }
+        },
+        "unresolved_high_severity": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "monitoring_plan": {
+      "type": "object",
+      "properties": {
+        "kpis": { "type": "array", "items": { "type": "string" } },
+        "review_cadence": { "type": "string" },
+        "rollback_conditions": { "type": "array", "items": { "type": "string" } },
+        "escalation_triggers": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "approval": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "approved_by": { "type": "string" },
+        "approved_at": { "type": "string", "format": "date-time" },
+        "scope": { "type": "string" },
+        "expiry": { "type": "string", "format": "date" }
+      }
+    },
+    "audit_trail": {
+      "type": "object",
+      "properties": {
+        "market_context_run_id": { "type": "string", "format": "uuid" },
+        "proposal_run_id": { "type": "string", "format": "uuid" },
+        "validation_run_id": { "type": "string", "format": "uuid" },
+        "challenge_run_id": { "type": "string", "format": "uuid" },
+        "human_interventions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "stage": { "type": "string" },
+              "action": { "type": "string" },
+              "reason": { "type": "string" },
+              "by": { "type": "string" },
+              "at": { "type": "string", "format": "date-time" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

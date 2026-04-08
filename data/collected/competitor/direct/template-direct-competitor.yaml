@@ -1,0 +1,83 @@
+# 竞品采集模板 - 直接竞争对手
+
+_metadata:
+  collected_at: "2026-04-08T10:30:00Z"
+  collected_by: "Collector Agent"
+  source_type: "public"
+  confidence: 0.78
+  source_url: "https://slamtec.com/products/..."
+  source_channel: "official website"
+  methodology: "官网报价 + 销售询价"
+  valid_from: "2026-04-01"
+  valid_to: "2026-07-01"
+  analyst_notes: "价格未经经销商验证，可能有季节折扣"
+
+competitor_name: "思岚科技"
+product_name: "LOBOT Vision Pro"
+category: "direct"
+
+pricing:
+  suggested_price: 300000                # 单位：CNY
+  price_range: [250000, 350000]
+  pricing_model: "一次性采购"
+  typical_discount: 0.10                 # 批量采购10%折扣
+  discount_conditions: "≥5套以上"
+  warranty_period_months: 12
+
+features:
+  - "室内SLAM导航与定位"
+  - "2D/3D多传感融合（激光+视觉）"
+  - "端侧AI推理能力"
+  - "IP45防护等级"
+  - "续航8小时标准工作"
+  - "支持自定义巡检路线"
+  - "ROS兼容接口"
+
+capabilities_vs_ours:
+  indoor_navigation: "equivalent"
+  outdoor_navigation: "worse"            # 不支持自建场景
+  multi_modal_sensing: "equivalent"
+  ai_processing: "worse"                 # 仅端侧基础推理
+  ease_of_deployment: "better"           # 开箱即用
+
+market_presence:
+  founded_year: 2013
+  employees_count: 300
+  key_customers:
+    - "阿里巴巴"
+    - "富士康"
+    - "大型工业企业"
+  estimated_annual_revenue: 5000000000   # 5亿+
+  market_share_estimate: 0.15            # 15% 室内巡检机器人市场
+
+competitive_notes: |
+  优势：
+  - 室内导航技术成熟，在工业场景应用广泛
+  - 官网信息透明，定价常规
+  - 有完整的生态体系（SDK、集成伙伴）
+  
+  劣势：
+  - 不支持户外应用（技术限制）
+  - 端侧AI能力有限，复杂推理需云端
+  - 价格相对较高（300k竞争力不如200k方案）
+
+sourcing_details:
+  - url: "https://slamtec.com/products/"
+    type: "official"
+    title: "LOBOT Vision Pro 官网产品页"
+    accessed_at: "2026-04-08"
+  - url: "https://news.slamtec.com/2026/..."
+    type: "news"
+    title: "思岚科技发布新一代巡检方案"
+    accessed_at: "2026-04-07"
+
+# 指标对标（相对于我们XPrice产品）
+competitive_positioning:
+  price_vs_ours: 1.0                      # 1.0=持平, >1=贵, <1=便宜
+  feature_completeness_score: 0.70        # 功能完整度评分
+  market_adoption: "strong"               # weak | moderate | strong
+  threat_level: "high"                    # low | medium | high
+  recommended_positioning: "premium + features"
+
+last_updated: "2026-04-08T10:30:00Z"
+verification_status: "active"             # active | archived | needs_update

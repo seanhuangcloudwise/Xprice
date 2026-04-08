@@ -1,0 +1,21 @@
+segment_id: commercial-idc
+
+_metadata:
+  collected_at: "2026-04-07T10:30:00Z"
+  collected_by: "external-tool"
+  source_type: "public"
+  confidence: 0.85
+  source_url: "https://example.com/market-source"
+
+market_value:
+  total_addressable_value: 1200000000
+  serviceable_addressable_value: 300000000
+  serviceable_obtainable_value: 60000000
+
+growth:
+  cagr_3y: 0.18
+  cagr_5y: 0.15
+
+notes:
+  - "把这里替换为你的采集结果"
+  - "填好后复制为 commercial-idc.yaml 或 financial-edc.yaml"

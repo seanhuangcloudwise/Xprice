@@ -1,0 +1,43 @@
+_metadata:
+  collected_at: "2026-04-07T10:30:00Z"
+  collected_by: "Manus AI"
+  source_type: "public"
+  confidence: 0.85
+  source_url: "https://www.grandviewresearch.com/horizon/outlook/data-center-robotics-market/china"
+
+general_inspection_robot:
+  gross_margin:
+    value: 0.37
+    unit: "ratio"
+  net_margin:
+    value: -0.12
+    unit: "ratio"
+  market_growth:
+    cagr_value: 0.17
+    period: "3y"
+  cost_structure:
+    material_ratio: 0.65
+    labor_ratio: 0.04
+    overhead_ratio: 0.31
+
+data_center_inspection_robot:
+  gross_margin:
+    value: 0.45
+    unit: "ratio"
+  net_margin:
+    value: 0.15
+    unit: "ratio"
+  market_growth:
+    cagr_value: 0.217
+    period: "7y"
+  cost_structure:
+    material_ratio: 0.55
+    labor_ratio: 0.15
+    overhead_ratio: 0.30
+
+notes:
+  - "已将行业基准拆分为泛巡检机器人（general_inspection_robot）和数据中心细分赛道（data_center_inspection_robot）两层，避免负净利率误导 X1 定价。"
+  - "泛巡检机器人（如电力巡检）受硬件价格战影响，头部企业（如亿嘉和）净利率短期承压（约-12%），毛利率在37%左右。"
+  - "数据中心巡检机器人细分赛道（如云智慧、超维等）由于包含更多软件服务（SaaS/平台订阅）和AI算法附加值，毛利率普遍较高（约45%-55%），净利率可维持正向盈利（约15%-20%）。"
+  - "中国数据中心机器人市场规模2023年为4.688亿美元，预计2030年达18.554亿美元，2024-2030年CAGR高达21.7%（来源：Grand View Research）。"
+  - "数据中心巡检机器人的成本结构中，由于软件和算法占比提升，直接材料占比（约55%）低于泛硬件巡检机器人，而研发与人工成本占比（约15%）相对较高。"

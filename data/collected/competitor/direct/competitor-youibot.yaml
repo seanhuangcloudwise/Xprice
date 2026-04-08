@@ -1,0 +1,87 @@
+# 竞品采集模板 - 直接竞争对手
+
+_metadata:
+  collected_at: "2026-04-07T12:00:00Z"
+  collected_by: "Manus AI"
+  source_type: "public"
+  confidence: 0.65
+  source_url: "https://en.youibot.com/products-category/aris-series.html"
+  source_channel: "official website"
+  methodology: "官网产品介绍及行业报告"
+  valid_from: "2026-04-01"
+  valid_to: "2026-12-31"
+  analyst_notes: |
+    优艾智合（Youibot）是国内领先的移动机器人企业，ARIS-IDC是其专门针对数据中心巡检推出的产品，市场占有率较高。
+    【置信度说明】
+    - 产品能力可信度：High (0.90)，基于官网详细介绍及行业评测。
+    - 价格可信度：Low (0.40)，官方未公开标准报价，当前价格为参考其高端机型定位的行业估算，未经销售询价验证。综合置信度下调至0.65。
+
+competitor_name: "优艾智合（Youibot）"
+product_name: "ARIS-IDC 2.0"
+category: "direct"
+
+pricing:
+  suggested_price: 300000                # 单位：CNY，参考高端机型价格区间
+  price_range: [250000, 400000]
+  pricing_model: "一次性采购"
+  typical_discount: 0.15                 # 预估行业平均折扣
+  discount_conditions: "项目打包或批量采购"
+  warranty_period_months: 12
+
+features:
+  - "多功能云台（高度升降与多角度对齐）"
+  - "热成像、工业相机、360°全景相机"
+  - "高低超声波传感器与安全激光雷达"
+  - "人脸识别与访客管理"
+  - "资产盘点与远程诊断"
+  - "YOUI-INS巡检控制系统（实时音视频、任务管理）"
+  - "8小时续航，最高速度1.5m/s"
+
+capabilities_vs_ours:
+  indoor_navigation: "equivalent"        # 均支持SLAM导航与避障
+  outdoor_navigation: "worse"            # ARIS-IDC主要针对室内IDC场景
+  multi_modal_sensing: "equivalent"      # 均具备温湿度、视觉、红外等感知
+  ai_processing: "equivalent"            # 均具备状态灯识别、仪表识别等AI能力
+  ease_of_deployment: "equivalent"       # 均强调无轨自然导航，无需场景改造
+
+market_presence:
+  founded_year: 2017
+  employees_count: 500
+  key_customers:
+    - "华为"
+    - "中国华能"
+    - "米其林"
+  estimated_annual_revenue: 200000000    # 预估
+  market_share_estimate: 0.15            # 预估
+
+competitive_notes: |
+  优势：
+  - 品牌知名度高，在移动机器人领域处于领先地位。
+  - ARIS-IDC 2.0产品成熟，具备人脸识别访客管理、资产盘点等高级功能。
+  - 拥有完善的YOUI-INS巡检控制系统，提供全面的数字化运维平台。
+  - 传感器配置丰富，包括360°全景相机和多功能升降云台。
+  
+  劣势：
+  - 作为高端产品，价格可能相对较高。
+  - 重点在于通用移动机器人平台，可能在某些特定IDC场景的深度定制上不如专精厂商灵活。
+
+sourcing_details:
+  - url: "https://en.youibot.com/products-category/aris-series.html"
+    type: "official"
+    title: "Autonomous Mobile Robots ARIS Series - Youibot"
+    accessed_at: "2026-04-07"
+  - url: "https://top3dshop.com/blog/youibot-brand-review"
+    type: "news"
+    title: "Automated Robotics for the World: YOUIBOT Brand Review"
+    accessed_at: "2026-04-07"
+
+# 指标对标（相对于云智慧数据中心机器人X1）
+competitive_positioning:
+  price_vs_ours: 1.2                      # 假设价格略高
+  feature_completeness_score: 0.90        # 功能完整度评分
+  market_adoption: "strong"               # weak | moderate | strong
+  threat_level: "high"                    # low | medium | high
+  recommended_positioning: "premium"
+
+last_updated: "2026-04-07T12:00:00Z"
+verification_status: "active"             # active | archived | needs_update

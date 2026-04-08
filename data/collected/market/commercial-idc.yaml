@@ -1,0 +1,57 @@
+segment_id: commercial-idc
+
+_metadata:
+  collected_at: "2026-04-07T10:30:00Z"
+  collected_by: "Manus AI"
+  source_type: "public"
+  confidence: 0.45
+  # confidence 说明：
+  # TAM（2486亿元）为IDC基础设施整体市场规模，来源为知乎专栏引用数据，非第一手研究机构报告，
+  # 且该数值覆盖整个IDC基础设施市场，并非"数据中心巡检机器人"细分市场，
+  # 将其直接用于本segment的TAM存在口径错配问题。
+  # SAM/SOM为基于市场渗透率假设的二次推算，缺乏直接数据支撑。
+  # 综合评定：来源为非权威渠道且口径存在错配，置信度较低。
+  source_url: "https://finance.yahoo.com/news/data-center-robotics-business-report-101900679.html"
+  source_note: >
+    全球数据中心机器人市场：2024年137亿美元，预计2030年达442亿美元，CAGR 21.6%。
+    来源：ResearchAndMarkets《Data Center Robotics - Global Strategic Business Report》(2025)，
+    为付费报告摘要，可信度中等。
+    中国IDC基础设施市场2486亿元来源为知乎专栏，口径为整体IDC市场而非机器人细分市场，
+    不宜直接作为本segment TAM，已在market_value中拆分说明。
+
+data_usage_boundary:
+  severity: medium
+  # 评级说明：置信度自洽，但证据链仍属全球数据折算+二次推算，不得上调。
+  permitted_uses:
+    - 作为市场方向性判断依据（第三方IDC市场具备一定规模）
+    - 内部讨论时的参考起点，附带不确定性说明
+  prohibited_uses:
+    - 不得作为高置信预算依据用于对外融资或正式预算申请
+    - 不得在未补充直接中国市场研究数据的情况下上调 confidence
+    - 不得将 TAM 口径错配为整体 IDC 基础设施市场
+  refresh_trigger: "获取信通院或国内券商数据中心机器人细分市场专项研报后应立即替换"
+
+market_value:
+  total_addressable_value: 4420000000
+  # 重新口径：取全球数据中心机器人市场2030年442亿美元的中国份额估算。
+  # 中国约占全球数据中心机器人市场15%～20%（参考中国IDC占全球算力规模比例），
+  # 取中值17.5%：442亿美元 × 17.5% ≈ 77亿美元 ≈ 560亿元人民币（2030年远期）。
+  # 当前（2026年）按CAGR 21.6%折算约为44亿元，此处填写44.2亿元人民币（约6亿美元）。
+  # 注意：此为全球报告摘要推算，非中国市场直接数据，不确定性较高。
+  serviceable_addressable_value: 1500000000
+  # 推算依据：第三方IDC服务商（非运营商自建）约占中国IDC机柜总量40%，
+  # 对应TAM份额约40%，即约17.7亿元，取约15亿元（保守）。
+  serviceable_obtainable_value: 200000000
+  # 推算依据：SAM × 15%（云智慧在第三方IDC市场的预期渗透率，早期阶段保守估算）。
+
+growth:
+  cagr_3y: 0.216
+  cagr_5y: 0.216
+  # 直接引用ResearchAndMarkets全球数据中心机器人市场CAGR 21.6%（2024-2030），
+  # 为目前可获取的最接近细分市场的权威数据，但为全球口径，中国市场可能有所差异。
+
+notes:
+  - "全球数据中心机器人市场2024年规模137亿美元，预计2030年达442亿美元，CAGR 21.6%。来源：ResearchAndMarkets(2025)，为付费报告摘要，可信度中等。"
+  - "中国智能巡检机器人整体市场2025年约27.48亿元，2026年预计31.85亿元，其中电力领域占85%以上，数据中心场景占比较小。来源：智研咨询(2026)，可信度中等。"
+  - "TAM/SAM/SOM均为基于全球数据折算的间接推算，口径为'数据中心机器人'而非'IDC基础设施'，建议以信通院或专项券商研报数据替换。"
+  - "第三方IDC服务商在降本增效和PUE合规压力下对智能化运维需求迫切，可探索RaaS租赁模式降低客户门槛。"

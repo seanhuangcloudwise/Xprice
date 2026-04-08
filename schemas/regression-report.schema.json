@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RegressionReport",
+  "description": "Output of the Validator agent — statistical verification of pricing proposals.",
+  "type": "object",
+  "required": ["schema_version", "artifact_type", "run_id", "created_at", "created_by", "proposal_run_id", "overall_verdict", "segment_results"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "artifact_type": { "const": "regression-report" },
+    "run_id": { "type": "string", "format": "uuid" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "created_by": { "const": "validator" },
+    "proposal_run_id": { "type": "string", "format": "uuid" },
+    "overall_verdict": { "type": "string", "enum": ["pass", "conditional_pass", "fail", "override_approved"] },
+    "high_risk": { "type": "boolean", "default": false },
+    "segment_results": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["proposed_price", "verdict", "metrics"],
+        "properties": {
+          "proposed_price": { "type": "number", "minimum": 0 },
+          "predicted_price": { "type": "number", "minimum": 0 },
+          "verdict": { "type": "string", "enum": ["pass", "conditional_pass", "fail"] },
+          "metrics": {
+            "type": ["object", "null"],
+            "properties": {
+              "r_squared": { "type": "number", "minimum": 0, "maximum": 1 },
+              "mape": { "type": "number", "minimum": 0 },
+              "residual_std_error": { "type": "number", "minimum": 0 },
+              "confidence_interval_95": {
+                "type": "object",
+                "required": ["lower", "upper"],
+                "properties": {
+                  "lower": { "type": "number" },
+                  "upper": { "type": "number" }
+                }
+              },
+              "within_confidence_interval": { "type": "boolean" }
+            }
+          },
+          "sensitivity": {
+            "type": "object",
+            "properties": {
+              "cost_plus_10pct": { "type": "number" },
+              "cost_minus_10pct": { "type": "number" },
+              "demand_plus_20pct": { "type": "number" },
+              "demand_minus_20pct": { "type": "number" },
+              "elasticity": { "type": "number" }
+            }
+          },
+          "outliers_detected": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "backtest_summary": {
+      "type": "object",
+      "properties": {
+        "periods_tested": { "type": "integer", "minimum": 0 },
+        "coverage_rate": { "type": "number", "minimum": 0, "maximum": 1 },
+        "avg_deviation": { "type": "number" }
+      }
+    },
+    "failed_metrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["metric", "threshold", "actual"],
+        "properties": {
+          "metric": { "type": "string" },
+          "threshold": { "type": "number" },
+          "actual": { "type": "number" },
+          "segment": { "type": "string" }
+        }
+      }
+    },
+    "override": {
+      "type": "object",
+      "properties": {
+        "override_reason": { "type": "string" },
+        "approved_by": { "type": "string" },
+        "approved_at": { "type": "string", "format": "date-time" },
+        "override_expiry": { "type": "string", "format": "date" },
+        "review_date": { "type": "string", "format": "date" }
+      }
+    }
+  }
+}

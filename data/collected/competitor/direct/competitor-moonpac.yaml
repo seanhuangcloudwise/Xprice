@@ -1,0 +1,121 @@
+# 竞品采集模板 - 直接竞争对手
+
+_metadata:
+  collected_at: "2026-04-07T14:30:00+08:00"
+  collected_by: "Collector Agent"
+  source_type: "public"
+  confidence: 0.55
+  source_url: "https://www.moonpac.com/aiops_1"
+  source_channel: "official website + search snippets"
+  methodology: "官网产品页 + 搜索结果摘要"
+  valid_from: "2026-04-07"
+  valid_to: "2026-07-07"
+  analyst_notes: |
+    蒙帕官网产品页为动态渲染，参数表格中的具体数值（如通行宽度、巡检速度、
+    识别率）未能完整加载，标准版参数来自搜索结果摘要（57cm*39cm*145cm，≤60kg）。
+    旗舰版与专业版核心参数估算自动力版（55cm*45cm*150cm，≤100kg）及行业对比。
+    【置信度说明】
+    - 产品能力可信度：Medium (0.75)，官网产品页为动态渲染，参数表格中的具体数值未能完整加载，部分参数为估算及搜索摘要。
+    - 价格可信度：Low (0.35)，定价纯属行业估算，未经销售询价验证。综合置信度下调至0.55。
+
+competitor_name: "上海蒙帕智能科技股份有限公司"
+product_name: "智能巡检机器人旗舰版 / 专业版"
+category: "direct"
+
+pricing:
+  suggested_price: 350000                # 单位：CNY，旗舰版估算中位值
+  price_range: [200000, 550000]          # 基础版~20万，专业版（带机械臂）~55万
+  pricing_model: "一次性采购 + 运维服务订阅"
+  typical_discount: 0.10                 # 批量或打包服务约10%折扣
+  discount_conditions: "≥3套或与智能运维综合管控平台打包采购"
+  warranty_period_months: 12
+
+features:
+  - "室内激光雷达SLAM导航（远距激光雷达）"
+  - "42U升降结构（旗舰版，覆盖全高度机柜）"
+  - "可见光相机 + 工业相机（高精度设备状态采集）"
+  - "红外热成像（设备温度异常检测）"
+  - "360°视频监控云台（旗舰版）"
+  - "六麦克风列阵（声音异常检测）"
+  - "温湿度/噪音/H2S/SO2多合一传感器"
+  - "超声波传感器 + 防跌落传感器 + 环形防撞条"
+  - "一体机交互屏（人机交互）"
+  - "模块化设计：基础巡检 + 可选配盘点/随工/交互模块（旗舰版）"
+  - "双机械臂（六轴主臂+二轴副臂）开关机柜门，机械臂定位精度mm级（专业版）"
+  - "RFID资产盘点（专业版）"
+  - "3D门把手识别，自动开关机柜门（专业版）"
+  - "续航≥20小时（专业版）"
+  - "四轮独立悬挂独立转向（专业版/动力版）"
+  - "智能运维综合管控平台：监控/运维管理/配置管理/3D机房可视化四大模块"
+  - "3D机房管理平台：资产/容量/告警/线路可视化"
+  - "7x24小时不间断监控，上千种指标，无代理模式"
+
+capabilities_vs_ours:
+  indoor_navigation: "equivalent"        # 同样激光SLAM，能力相近
+  outdoor_navigation: "worse"            # 无室外产品，仅支持室内平坦地面
+  multi_modal_sensing: "equivalent"      # 旗舰版传感器配置丰富，与X1基本持平
+  ai_processing: "equivalent"            # 深度学习识别，平台AI能力相近
+  ease_of_deployment: "equivalent"       # 均需现场踏勘建图，部署周期相近
+  asset_inventory: "better"              # 专业版支持RFID+机械臂盘点，能力更强
+  mechanical_arm: "better"               # 专业版双机械臂可开关机柜门，X1无此能力
+  terrain_adaptability: "worse"          # 仅支持平坦室内，无楼梯/陡坡通过能力
+  software_platform: "better"            # 20余年运维服务沉淀，平台功能更完整成熟
+
+market_presence:
+  founded_year: 2003                     # 20余年运维服务经验（官网表述）
+  employees_count: 300                   # 估算，含运维服务团队
+  key_customers:
+    - "头部运营商（电信/联通/移动，7台机器人协同案例）"
+    - "金融服务业"
+    - "交通运输业"
+    - "工程建筑业"
+    - "鞍钢数科"
+  estimated_annual_revenue: 200000000    # 估算约2亿元（含运维服务收入）
+  market_share_estimate: 0.12            # 估算12%，IDC机房巡检机器人市场
+
+competitive_notes: |
+  优势：
+  - 20余年IT运维服务背景，客户信任度高，能提供"机器人+运维服务"一体化方案
+  - 专业版双机械臂可开关机柜门，是国内IDC巡检机器人中少见的复合作业能力
+  - 旗舰版模块化设计灵活，客户可按需选配，降低初始采购门槛
+  - 智能运维综合管控平台功能完整（监控+资产+配置+3D可视化），平台粘性强
+  - 已获央视报道，品牌曝光度高，在金融、运营商等行业有成熟案例
+
+  劣势：
+  - 不支持楼梯、陡坡等复杂地形，通过性弱于X1
+  - 官网产品参数页动态渲染，核心规格（通行宽度、巡检速度）无法直接获取
+  - 产品线较多（旗舰/专业/动力版），定价体系复杂，客户选型成本高
+  - 机器人硬件研发积累相对较短（近5年转型），硬件可靠性口碑仍在建立中
+
+sourcing_details:
+  - url: "https://www.moonpac.com/aiops_1"
+    type: "official"
+    title: "蒙帕智能巡检机器人旗舰版产品页"
+    accessed_at: "2026-04-07"
+  - url: "https://www.moonpac.com/aiops_5"
+    type: "official"
+    title: "蒙帕智能巡检机器人专业版产品页"
+    accessed_at: "2026-04-07"
+  - url: "https://www.moonpac.com/aiops_4"
+    type: "official"
+    title: "蒙帕智能巡检机器人动力版产品页（含完整参数）"
+    accessed_at: "2026-04-07"
+  - url: "https://www.moonpac.com/aiops_3"
+    type: "official"
+    title: "蒙帕智能巡检机器人基础版产品页"
+    accessed_at: "2026-04-07"
+  - url: "https://www.moonpac.com/page1000155?article_id=421"
+    type: "official"
+    title: "更灵活、更全面、更高效：蒙帕智能巡检机器人旗舰版发布新闻（2025-01-17）"
+    accessed_at: "2026-04-07"
+
+# 指标对标（相对于我们X1产品）
+competitive_positioning:
+  price_vs_ours: 1.05                    # 旗舰版估算略高于X1，专业版（带机械臂）明显更贵
+  feature_completeness_score: 0.80       # IDC场景功能完整度较高，机械臂+RFID是加分项
+  market_adoption: "strong"              # IDC市场渗透较深，运营商/金融客户群稳固
+  threat_level: "high"                   # 直接竞争IDC机房巡检，软硬件一体化方案威胁大
+  recommended_positioning: "地形通过性 + 端云一体架构 + 跨场景泛化能力"
+
+last_updated: "2026-04-07T14:30:00+08:00"
+verification_status: "active"

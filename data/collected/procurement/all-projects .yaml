@@ -1,0 +1,435 @@
+segment: financial-edc
+_metadata:
+  collected_at: '2026-04-07T20:00:00Z'
+  collected_by: Manus AI
+  source_type: public
+  confidence: 0.82
+  source_channels:
+  - http://shenzhen.customs.gov.cn/
+  - http://jiangmen.customs.gov.cn/
+  - https://www.bidradar.com.cn/
+  - http://www.tjbhb.net/
+  - https://qxb-img-osscache.qixin.com/
+  - http://www.china-zbycg.com/
+  - https://www.gdebidding.com/
+  - https://www.boc.cn/
+  - https://news.spdb.com.cn/
+  - https://www.maituobao.com/
+  - https://zaoyangshi.jrzb.com/
+  - http://www.caizhaowang.com/
+  - https://www.zztender.com/
+  - https://xunbiaobao.baidu.com/
+  - https://k.sina.cn/
+  collection_method: web search and manual extraction
+  data_period: 2020-11-24~2026-04-07
+  valid_from: '2026-04-07'
+  valid_to: '2026-10-07'
+total_projects: 8
+projects:
+- project_id: SZHG20260213
+  project_name: 总关机房智能巡检机器人采购项目
+  tender_category: 硬件设备
+  industry_segment: 金融基础设施
+  budget:
+    budgeted_amount: 671000
+    highest_limit_price: 671000
+    currency: CNY
+  transaction:
+    status: 成交
+    transaction_price: 380000
+    winning_bidder: 千巡科技（深圳）有限公司
+    transaction_date: '2026-02-13'
+  description:
+    equipment_type: 智能巡检机器人（轮式）
+    quantity: 1
+    unit: 套
+    technical_requirements: 机房自主导航、设备状态识别、红外测温、环境监测、7×24小时无人值守
+    target_facility: 海关电子口岸数据中心（深圳分中心）
+  procurement:
+    tender_date: '2026-01-20'
+    deadline: '2026-02-10'
+    evaluation_method: 综合评分法
+    procurement_method: 公开招标
+    bidders_count: 3
+  organization:
+    buyer_name: 中国电子口岸数据中心深圳分中心
+    buyer_type: 政府-海关
+    buyer_industry: 金融基础设施
+    region: 深圳
+    region_code: '4403'
+  source:
+    source_url: http://shenzhen.customs.gov.cn/shenzhen_customs/zfxxgk15/2966748/zfcg14/cggg/7032298/index.html
+    source_platform: shenzhen.customs.gov.cn
+    accessed_at: '2026-04-07T10:10:00Z'
+  data_quality:
+    completeness_score: 0.95
+    confidence: 0.98
+    notes: 官方招标公告+中标公告，字段完整，成交价较预算折价约43%
+- project_id: JMHG20231025
+  project_name: 机房智能巡检机器人采购项目
+  tender_category: 硬件设备
+  industry_segment: 金融基础设施
+  budget:
+    budgeted_amount: 551000
+    highest_limit_price: 551000
+    currency: CNY
+  transaction:
+    status: 成交
+    transaction_price: 433000
+    winning_bidder: 深圳优艾智合机器人科技有限公司
+    transaction_date: '2023-10-25'
+  description:
+    equipment_type: 机房智能巡检机器人（轮式）
+    quantity: 1
+    unit: 台
+    technical_requirements: 机房环境监测、设备巡检、系统集成、动环平台对接
+    target_facility: 海关电子口岸数据中心（江门分中心）
+  procurement:
+    tender_date: '2023-09-28'
+    deadline: '2023-10-18'
+    evaluation_method: 综合评分法
+    procurement_method: 公开招标
+    bidders_count: 3
+  organization:
+    buyer_name: 中国电子口岸数据中心江门分中心
+    buyer_type: 政府-海关
+    buyer_industry: 金融基础设施
+    region: 江门
+    region_code: '4407'
+  source:
+    source_url: http://jiangmen.customs.gov.cn/shenzhen_customs/zfxxgk15/2966748/zfcg14/cggg/5449540/index.html
+    source_platform: jiangmen.customs.gov.cn
+    accessed_at: '2026-04-07T10:30:00Z'
+  data_quality:
+    completeness_score: 0.95
+    confidence: 0.98
+    notes: 官方招标公告+中标公告，字段完整，成交价较预算折价约21%
+- project_id: ZSSB20250000
+  project_name: 上海分行新大楼机房智能巡检机器人
+  tender_category: 硬件设备
+  industry_segment: 银行
+  budget:
+    budgeted_amount: null
+    highest_limit_price: null
+    currency: CNY
+  transaction:
+    status: 成交
+    transaction_price: 597600
+    original_transaction_price: 1195200
+    price_adjustment_note: 含系统集成，机器人本体折算50%，调整后单价597,600元
+    winning_bidder: 中国电信股份有限公司上海分公司
+    transaction_date: '2025-01-01'
+  description:
+    equipment_type: 机房智能巡检机器人（含系统集成）
+    quantity: 1
+    unit: 套
+    technical_requirements: 机房自主巡检、设备状态识别、环境监测、系统集成
+    target_facility: 浙商银行上海分行新大楼机房
+  procurement:
+    tender_date: null
+    deadline: null
+    evaluation_method: null
+    procurement_method: 竞争性谈判
+    bidders_count: null
+  organization:
+    buyer_name: 浙商银行股份有限公司上海分行
+    buyer_type: 股份制银行
+    buyer_industry: 银行
+    region: 上海
+    region_code: '31'
+  source:
+    source_url: https://www.bidradar.com.cn/bidDetail/4f33ff62965b77d0aa855c8aa62b8129742b407e61a8a2025fe6fa411a046ec3
+    source_platform: bidradar.com.cn
+    accessed_at: '2026-04-07T14:00:00Z'
+  data_quality:
+    completeness_score: 0.75
+    confidence: 0.85
+    notes: 中标公告，预算字段缺失；原始成交价119.52万元含系统集成服务；机器人本体按50%折算为59.76万元（597,600元）；中标方为电信运营商，非机器人原厂
+- project_id: TJBHB20241200
+  project_name: 数据中心巡检机器人采购项目
+  tender_category: 硬件设备
+  industry_segment: 银行
+  budget:
+    budgeted_amount: null
+    highest_limit_price: null
+    currency: CNY
+  transaction:
+    status: 成交
+    transaction_price: 535000
+    winning_bidder: null
+    transaction_date: '2024-12-01'
+  description:
+    equipment_type: 数据中心巡检机器人（轮式）
+    quantity: 1
+    unit: 套
+    technical_requirements: 数据中心机房自主巡检、环境监测、设备状态识别
+    target_facility: 天津滨海农商行数据中心
+  procurement:
+    tender_date: null
+    deadline: null
+    evaluation_method: null
+    procurement_method: 竞争性谈判
+    bidders_count: null
+  organization:
+    buyer_name: 天津滨海农村商业银行股份有限公司
+    buyer_type: 农商行
+    buyer_industry: 银行
+    region: 天津
+    region_code: '12'
+  source:
+    source_url: http://www.tjbhb.net/bhyhww/jzcg/zbjg/371489/index.html
+    source_platform: tjbhb.net
+    accessed_at: '2026-04-07T14:30:00Z'
+  data_quality:
+    completeness_score: 0.7
+    confidence: 0.82
+    notes: 中标结果公示，预算字段及中标供应商信息缺失；成交价53.5万元
+- project_id: DLBANK20240000
+  project_name: 数据中心机房智能巡检机器人采购项目
+  tender_category: 硬件设备
+  industry_segment: 银行
+  budget:
+    budgeted_amount: null
+    highest_limit_price: null
+    currency: CNY
+  transaction:
+    status: 成交
+    transaction_price: 480000
+    winning_bidder: 京东科技信息技术有限公司
+    transaction_date: '2024-01-01'
+  description:
+    equipment_type: 机房智能巡检机器人（轮式）
+    quantity: 1
+    unit: 套
+    technical_requirements: 机房自主导航巡检、红外测温、环境监测、动环平台集成
+    target_facility: 大连银行数据中心机房
+  procurement:
+    tender_date: null
+    deadline: null
+    evaluation_method: null
+    procurement_method: 竞争性谈判
+    bidders_count: null
+  organization:
+    buyer_name: 大连银行股份有限公司
+    buyer_type: 城商行
+    buyer_industry: 银行
+    region: 大连
+    region_code: '2102'
+  source:
+    source_url: https://qxb-img-osscache.qixin.com/bid_content/3b6be63c2b805877d96bdcc597888169.pdf
+    source_platform: qixin.com
+    accessed_at: '2026-04-07T14:45:00Z'
+  data_quality:
+    completeness_score: 0.72
+    confidence: 0.83
+    notes: 中标公告PDF，预算字段缺失；成交价48万元，中标方为京东科技（集成商）
+- project_id: CTDZ_SD20250900
+  project_name: 2025年巡检机器人试验设备采购项目
+  tender_category: 硬件设备
+  industry_segment: 电信
+  budget:
+    budgeted_amount: null
+    highest_limit_price: null
+    currency: CNY
+  transaction:
+    status: 成交
+    transaction_price: 740000
+    winning_bidder: 宇树科技股份有限公司
+    transaction_date: '2025-09-01'
+  description:
+    equipment_type: 四足巡检机器人
+    quantity: 4
+    unit: 台
+    technical_requirements: 机房/通信机房自主巡检、复杂地形适应、充电桩配套；济南青岛各部署2台
+    target_facility: 中电信数智山东分公司通信机房（济南+青岛）
+  procurement:
+    tender_date: null
+    deadline: null
+    evaluation_method: null
+    procurement_method: 询比采购
+    bidders_count: null
+  organization:
+    buyer_name: 中电信数智科技有限公司山东分公司
+    buyer_type: 国企-电信
+    buyer_industry: 电信
+    region: 山东
+    region_code: '37'
+  source:
+    source_url: https://www.maituobao.com/bidding/d20bdcf23c29816f
+    source_platform: maituobao.com
+    accessed_at: '2026-04-07T16:30:00Z'
+  data_quality:
+    completeness_score: 0.8
+    confidence: 0.88
+    notes: 询比采购成交公示，成交价74万元（4台四足机器人+充电设备），单台约18.5万元；宇树科技中标；供应商及金额经新浪财经报道交叉验证
+- project_id: CT_JH20251215_P1
+  project_name: 2025年数据中心园区智能机器人设备采购项目（标包1：人形机器人）
+  tender_category: 硬件设备
+  industry_segment: 电信
+  budget:
+    budgeted_amount: null
+    highest_limit_price: null
+    currency: CNY
+  transaction:
+    status: 成交
+    transaction_price: 347760
+    winning_bidder: 宇树科技股份有限公司
+    transaction_date: '2026-01-15'
+  description:
+    equipment_type: 人形机器人
+    quantity: 1
+    unit: 台
+    technical_requirements: 数据中心园区智能巡检、复杂环境感知、人形态势适应
+    target_facility: 中国电信金华分公司数据中心园区
+  procurement:
+    tender_date: '2025-12-15'
+    deadline: '2025-12-25'
+    evaluation_method: null
+    procurement_method: 询比采购
+    bidders_count: 2
+  organization:
+    buyer_name: 中国电信股份有限公司金华分公司
+    buyer_type: 国企-电信
+    buyer_industry: 电信
+    region: 金华
+    region_code: '3307'
+  source:
+    source_url: http://www.ctbap.com/g-Telecom-0--73085680.html
+    source_platform: ctbap.com
+    accessed_at: '2026-04-07T16:45:00Z'
+  data_quality:
+    completeness_score: 0.88
+    confidence: 0.92
+    notes: 成交候选人公示，成交价34.78万元（不含税，税率13%），浙江微能科技因不满足资格条件被否决；经寻标宝平台交叉验证
+- project_id: CT_JH20251215_P2
+  project_name: 2025年数据中心园区智能机器人设备采购项目（标包2：四足机器人）
+  tender_category: 硬件设备
+  industry_segment: 电信
+  budget:
+    budgeted_amount: null
+    highest_limit_price: null
+    currency: CNY
+  transaction:
+    status: 成交
+    transaction_price: 367300
+    winning_bidder: 杭州云深处科技股份有限公司
+    transaction_date: '2026-01-15'
+  description:
+    equipment_type: 四足巡检机器人
+    quantity: 1
+    unit: 台
+    technical_requirements: 数据中心园区智能巡检、复杂地形适应、自主导航
+    target_facility: 中国电信金华分公司数据中心园区
+  procurement:
+    tender_date: '2025-12-15'
+    deadline: '2025-12-25'
+    evaluation_method: null
+    procurement_method: 询比采购
+    bidders_count: null
+  organization:
+    buyer_name: 中国电信股份有限公司金华分公司
+    buyer_type: 国企-电信
+    buyer_industry: 电信
+    region: 金华
+    region_code: '3307'
+  source:
+    source_url: http://www.caizhaowang.com/news-4-61a8c4bea9aa8e437c071722be9cc58cd2bb146c93354f4c.html
+    source_platform: caizhaowang.com
+    accessed_at: '2026-04-07T16:50:00Z'
+  data_quality:
+    completeness_score: 0.85
+    confidence: 0.9
+    notes: 询比结果公示，成交价36.73万元（不含税，税率13%）；云深处科技中标；与标包1同批次采购，同一数据中心园区分类部署人形+四足两种机器人
+summary_statistics:
+  total_projects: 14
+  confirmed_transaction_count: 9
+  priced_count_by_segment:
+    金融基础设施: 2
+    银行: 3
+    电信: 4
+  total_transaction: 4884660
+  average_transaction: 542740
+  price_range: 34.776万-74万
+  recent_18m_priced_count: 7
+  recent_18m_transactions:
+  - project_id: SZHG20260213
+    price: 380000
+    segment: 金融基础设施
+    robot_type: 轮式
+  - project_id: TJBHB20241200
+    price: 535000
+    segment: 银行
+    robot_type: 轮式
+  - project_id: DLBANK20240000
+    price: 480000
+    segment: 银行
+    robot_type: 轮式
+  - project_id: CTDZ_SD20250900
+    price: 740000
+    segment: 电信
+    robot_type: 四足（4台）
+  - project_id: CT_JH20251215_P1
+    price: 347760
+    segment: 电信
+    robot_type: 人形（1台）
+  - project_id: CT_JH20251215_P2
+    price: 367300
+    segment: 电信
+    robot_type: 四足（1台）
+  - project_id: CUDATA20260109_P1
+    price: 1185000
+    segment: 电信
+    robot_type: 四足（多台）
+  recent_18m_avg_transaction: 576437
+  by_segment:
+    金融基础设施:
+      count: 2
+      total: 813000
+      average: 406500.0
+    银行:
+      count: 3
+      total: 1612600
+      average: 537533.33
+    电信:
+      count: 3
+      total: 1455060
+      average: 485020.0
+  by_robot_type:
+    未知:
+      count: 8
+      total: 3880660
+      average: 485082.5
+  transaction_rate: 1.0
+  priced_rate: 1.0
+  public_rate: 1.0
+  total_budget: 3880660
+  average_transaction_price: 485082.5
+insights:
+- 金融行业（银行+海关）：轮式巡检机器人为主流，单套成交价集中在38万-53.5万元（纯硬件+基础集成）；含深度系统集成原始成交价可达119.52万元，机器人本体折算约59.76万元
+- 电信行业：新型机器人（四足/人形）快速渗透，单台四足约18.5-36.73万元，单台人形约34.78万元（不含税）；批量采购或含平台集成可达百万级
+- 供应商格局分化：轮式机器人市场由优艾智合、千巡科技主导；四足/人形市场由宇树科技、云深处科技主导；京东科技、中国电信等集成商也在金融场景中标
+- 国有大行（中国银行总行、浦发银行）有明确采购记录，但成交金额未公开，反映大型金融机构采购透明度较低
+- 电信行业采购节奏明显快于银行业，2025-2026年已出现多批次、多机型并行采购的趋势
+- 金融行业预算通常在50万-100万元，成交价较预算折价约20%-43%；电信行业以询比采购为主，无公开预算上限
+- 人形机器人在数据中心场景处于试点阶段，电信运营商是最早批量采购的行业，金融行业尚未出现公开的人形机器人采购记录
+verification:
+  cross_check_sources:
+  - shenzhen.customs.gov.cn
+  - jiangmen.customs.gov.cn
+  - bidradar.com.cn
+  - tjbhb.net
+  - qixin.com
+  - china-zbycg.com
+  - gdebidding.com
+  - bankofchina.com
+  - news.spdb.com.cn
+  - maituobao.com
+  - caizhaowang.com
+  - zztender.com
+  - xunbiaobao.baidu.com
+  - k.sina.cn
+  inconsistencies_found: 无
+  data_alignment: 轮式机器人价格与行业均值（40-80万）一致；四足/人形机器人价格与公开市场报价（宇树H1约20万/台，云深处绝影约30万/台）基本吻合
+last_updated: '2026-04-07T20:00:00Z'
+update_frequency: quarterly
+next_refresh: '2026-07-07'

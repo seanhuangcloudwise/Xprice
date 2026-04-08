@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+*.DS_Store
+data/raw/*
+data/artifacts/*
+data/manual-overrides/*
+!data/**/.gitkeep

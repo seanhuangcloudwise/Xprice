@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LLMChallenges",
+  "description": "Output of the Reviewer agent — multi-model structured challenges on the pricing proposal.",
+  "type": "object",
+  "required": ["schema_version", "artifact_type", "run_id", "created_at", "created_by", "proposal_run_id", "models_used", "reviews", "conflict_summary"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "artifact_type": { "const": "llm-challenges" },
+    "run_id": { "type": "string", "format": "uuid" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "created_by": { "const": "reviewer" },
+    "proposal_run_id": { "type": "string", "format": "uuid" },
+    "models_used": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "type": "string" }
+    },
+    "reviews": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["model", "stance", "concerns"],
+        "properties": {
+          "model": { "type": "string" },
+          "stance": { "type": "string", "enum": ["accept", "challenge", "abstain"] },
+          "concerns": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["topic", "severity"],
+              "properties": {
+                "topic": { "type": "string" },
+                "severity": { "type": "string", "enum": ["low", "medium", "high", "critical"] },
+                "evidence_ref": { "type": "string" },
+                "impact_estimate": { "type": "string" },
+                "alternative_suggestion": { "type": "string" },
+                "status": { "type": "string", "enum": ["valid_challenge", "observation", "hallucination_filtered"], "default": "valid_challenge" }
+              }
+            }
+          },
+          "raw_response_hash": { "type": "string" }
+        }
+      }
+    },
+    "conflict_summary": {
+      "type": "object",
+      "required": ["conflict_topics", "overall_consensus_score"],
+      "properties": {
+        "conflict_topics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["topic", "consensus_score", "max_severity"],
+            "properties": {
+              "topic": { "type": "string" },
+              "consensus_score": { "type": "number", "minimum": 0, "maximum": 1 },
+              "max_severity": { "type": "string", "enum": ["low", "medium", "high", "critical"] },
+              "models_raising": { "type": "array", "items": { "type": "string" } },
+              "requires_escalation": { "type": "boolean" }
+            }
+          }
+        },
+        "overall_consensus_score": { "type": "number", "minimum": 0, "maximum": 1 },
+        "escalation_required": { "type": "boolean" }
+      }
+    },
+    "hallucinations_filtered": { "type": "integer", "minimum": 0 }
+  }
+}
